@@ -1,0 +1,13 @@
+Welcome to the CS690-FinalProject- wiki!
+
+# Business Requirements
+Develop a software application that enables users to effectively track, report, and visualize their Spanish vocabulary learning progress. 
+
+# Use Cases
+    UC1: Collect Words Learned from User)
+       FR1: User will clock in
+       FR2: User Enters Spanish word learned.
+       FR3: User enters a comprehension score of 1 – 3 (1 being comprehension low – 3 Being High comprehension.) and Timestamp.
+       FR4: The system shall store the data.
+       FR5: User clocks out.
+       NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English 
