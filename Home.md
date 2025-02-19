@@ -12,7 +12,7 @@ Develop a software application that enables users to effectively track, report, 
 
   * [FR3: User enters a comprehension score ](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
 
- 
-       FR4: The system shall store the data.
+  * [FR4: The system shall store the data. ](https://github.com/Scott1272/CS690-FinalProject-/issues/4)
+
        FR5: User clocks out.
        NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English 
