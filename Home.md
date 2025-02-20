@@ -20,10 +20,10 @@ Develop a software application that enables users to effectively track, report, 
      * [FR11: Display Words by Comprehension Category](https://github.com/Scott1272/CS690-FinalProject-/issues/12)
      * [FR10: Select the comprehension report to view](https://github.com/Scott1272/CS690-FinalProject-/issues/13)
 
-
+* **UC4: End** 
 
 # Non-Functional Requirements
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
 
 # Constraint
- 
+ [Constraint: Dotnet version 8](https://github.com/Scott1272/CS690-FinalProject-/issues/9)
