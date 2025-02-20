@@ -4,7 +4,7 @@ Welcome to the CS690-FinalProject- wiki!
 Develop a software application that enables users to effectively track, report, and visualize their Spanish vocabulary learning progress. 
 
 # Use Cases
-* UC1: Collect Words Learned from User
+* **UC1: Collect Words Learned from User**
      * [FR1: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
      * [FR2: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
      * [FR3: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
@@ -16,6 +16,15 @@ Develop a software application that enables users to effectively track, report, 
 
 
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
+
+* **UC2: Update Comprehension Score**
+
+
+
+
+
+
+
 
 * UC2: Analyze Data  
 FR1: System shall provide comprehension score by word and date recorded.
