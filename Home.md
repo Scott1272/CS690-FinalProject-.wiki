@@ -16,16 +16,14 @@ Develop a software application that enables users to effectively track, report, 
      * [FR8: Update Comprehension Score Task](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
      * [FR9: User shall select word that the comprehension score will be updated and make update](https://github.com/Scott1272/CS690-FinalProject-/issues/11)
 
+* **UC3: View Data** 
+     * [FR11: Display Words by Comprehension Category](https://github.com/Scott1272/CS690-FinalProject-/issues/12)
+     * [FR10: Select the comprehension report to view](https://github.com/Scott1272/CS690-FinalProject-/issues/13)
 
 
-
-
-
-
-
-* UC2: Analyze Data  
-FR1: System shall provide comprehension score by word and date recorded.
-FR2: System shall provide recommendations for further study based on analyzed data.
 
 # Non-Functional Requirements
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
+
+# Constraint
+ 
