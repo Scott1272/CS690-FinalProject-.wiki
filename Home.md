@@ -24,6 +24,9 @@ Develop a software application that enables users to effectively track, report, 
 
 # Non-Functional Requirements
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
+  * [NFR2: Test Coverage](https://github.com/Scott1272/CS690-FinalProject-/issues/15)
+  * [NFR3: Automated Testing](https://github.com/Scott1272/CS690-FinalProject-/issues/16)
+  * [NFR4: Uptime](https://github.com/Scott1272/CS690-FinalProject-/issues/17)
 
-# Constraint
+# Constraints
  * [Constraint: Dotnet version 8](https://github.com/Scott1272/CS690-FinalProject-/issues/9)
