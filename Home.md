@@ -1,4 +1,33 @@
-Welcome to the CS690-FinalProject- wiki!
+* The Scenario 
+     Scenario: A Day in the Life of Mateo
+
+     **Morning** 
+    
+     Mateo opens his language learning app to practice Spanish vocabulary. After a quick session, he feels good about learning new words but wonders, 
+     “How many words have I actually mastered so far?”
+     He checks the app, but it only shows today’s score. “I’d love to see how much progress I’ve made overall,” he thinks.
+     
+     **Late Morning**
+
+     At work, Mateo mentions his Spanish lessons to his coworker Lila, who suggests tracking his progress with a notebook. “Write down the words you 
+     struggle with the most,” she says. Mateo thinks it’s a great idea but knows he’ll forget to update it regularly.
+     
+     **Lunch**
+
+     During lunch, Mateo watches a video in Spanish and picks up a couple of new phrases. “That was fun,” he thinks, but he quickly forgets to note them 
+     down. “If only I had a simple way to log everything I learn,” he muses.
+ 
+     **Afternoon**
+
+     On his way home, Mateo overhears someone speaking fluent Spanish on the subway. “I want to get there someday,” he thinks, feeling both inspired and 
+     overwhelmed. “If I could see how much I’ve improved, maybe I’d stay more motivated.”
+ 
+     **Evening**
+
+     Back home, Mateo tries to organize his scattered Spanish notes. Between a pile of flashcards, random app scores, and a partially filled notebook, 
+     it’s hard to track his progress.
+     “If I had a way to combine everything into one place, I could focus on improving instead of sorting through all this,” Mateo sighs.
+
 
 # Business Requirements
 Develop a software application that enables users to effectively track, report, and visualize their Spanish vocabulary learning progress. 
