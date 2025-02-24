@@ -49,7 +49,7 @@ Develop a software application that enables users to effectively track, report, 
 
 * **UC3: View Data** 
      * [FR3.01 User is given option of next task](https://github.com/Scott1272/CS690-FinalProject-/issues/20)     
-     
+     * [FR3.02: User selects view report](https://github.com/Scott1272/CS690-FinalProject-/issues/21)
      * [FR3.03: Display Words by Comprehension Category](https://github.com/Scott1272/CS690-FinalProject-/issues/12)
      * [FR10: Select the comprehension report to view](https://github.com/Scott1272/CS690-FinalProject-/issues/13)
 
