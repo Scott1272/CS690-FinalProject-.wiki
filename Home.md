@@ -41,8 +41,9 @@ Develop a software application that enables users to effectively track, report, 
      * [FR1.05: The system shall store the data](https://github.com/Scott1272/CS690-FinalProject-/issues/8)
      * [FR1.06: User Selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/5)
 
-* **UC2: Update Comprehension Score**
-     * [FR8: Update Comprehension Score Task](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
+* **UC2.00: Update Comprehension Score**
+     * [FR2.01: Update Comprehension Score Task](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
+
      * [FR9: User shall select word that the comprehension score will be updated and make update](https://github.com/Scott1272/CS690-FinalProject-/issues/11)
 
 * **UC3: View Data** 
