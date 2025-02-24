@@ -50,13 +50,13 @@ Develop a software application that enables users to effectively track, report, 
      * [FR2.03: Update comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/18)
      * [FR2.04: User selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/19)
 
-* **UC3: View Data** 
+* **UC3.00: View Data** 
      * [FR3.01 User is given option of next task](https://github.com/Scott1272/CS690-FinalProject-/issues/20)     
      * [FR3.02: User selects view report](https://github.com/Scott1272/CS690-FinalProject-/issues/21)
      * [FR3.03: Display Words by Comprehension Category](https://github.com/Scott1272/CS690-FinalProject-/issues/12)
      * [FR3.04: User selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/22)
 
-* **UC4: End** 
+* **UC4.00: End** 
 
      * [FR4.01: User is presented with options of next task](https://github.com/Scott1272/CS690-FinalProject-/issues/23)
      * [FR4.02: User selects end to clock out](https://github.com/Scott1272/CS690-FinalProject-/issues/24)
