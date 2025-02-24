@@ -35,9 +35,9 @@ Develop a software application that enables users to effectively track, report, 
 # Use Cases
 
 * **UC0.01: User clocks into application**
+     * [FR0.01: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
 
 * **UC1.00: Collect Words Learned from User**
-     * [FR1.01: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
      * [FR1.02: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
      * [FR1.03: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
      * [FR1.04: User enters a comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
