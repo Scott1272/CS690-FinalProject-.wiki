@@ -33,13 +33,13 @@
 Develop a software application that enables users to effectively track, report, and visualize their Spanish vocabulary learning progress. 
 
 # Use Cases
-* **UC1: Collect Words Learned from User**
-     * [FR1: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
-     * [FR2: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
-     * [FR3: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
-     * [FR4: User enters a comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
-     * [FR5: The system shall store the data](https://github.com/Scott1272/CS690-FinalProject-/issues/8)
-     * [FR6: User Selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/5)
+* **UC1.00: Collect Words Learned from User**
+     * [FR1.01: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
+     * [FR1.02: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
+     * [FR1.03: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
+     * [FR1.04: User enters a comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
+     * [FR1.05: The system shall store the data](https://github.com/Scott1272/CS690-FinalProject-/issues/8)
+     * [FR1.06: User Selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/5)
 
 * **UC2: Update Comprehension Score**
      * [FR8: Update Comprehension Score Task](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
