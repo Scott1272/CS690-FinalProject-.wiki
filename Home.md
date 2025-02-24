@@ -59,7 +59,7 @@ Develop a software application that enables users to effectively track, report, 
 * **UC4: End** 
 
      * [FR4.01: User is presented with options of next task](https://github.com/Scott1272/CS690-FinalProject-/issues/23)
-     * [4.02: User selects end to clock out](https://github.com/Scott1272/CS690-FinalProject-/issues/24)
+     * [FR4.02: User selects end to clock out](https://github.com/Scott1272/CS690-FinalProject-/issues/24)
 
 # Non-Functional Requirements
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
