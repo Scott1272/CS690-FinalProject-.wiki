@@ -43,8 +43,8 @@ Develop a software application that enables users to effectively track, report, 
 
 * **UC2.00: Update Comprehension Score**
      * [FR2.01: Select option to update comprehension score of existing words in system](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
-     * [FR2.02: Update comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/18)
-     * [FR9: User shall select word that the comprehension score will be updated and make update](https://github.com/Scott1272/CS690-FinalProject-/issues/11)
+     * [FR2.02: User shall select word that the comprehension score will be updated and make update](https://github.com/Scott1272/CS690-FinalProject-/issues/11)
+     * [FR2.03: Update comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/18)
 
 * **UC3: View Data** 
      * [FR11: Display Words by Comprehension Category](https://github.com/Scott1272/CS690-FinalProject-/issues/12)
