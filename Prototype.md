@@ -6,3 +6,10 @@
 
 # Update your comprehension Score
 ![image](https://github.com/user-attachments/assets/7d62f0be-7005-462b-bb0d-893e6d81146e)
+
+# Select Report
+![image](https://github.com/user-attachments/assets/a91e6709-38af-4c3a-acf4-c43b29ce0fe1)
+
+# View Report
+![image](https://github.com/user-attachments/assets/3ee28ee6-ab27-4939-b49a-497a90d15699)
+ 
