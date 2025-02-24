@@ -38,11 +38,11 @@ Develop a software application that enables users to effectively track, report, 
      * [FR0.01: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
 
 * **UC1.00: Collect Words Learned from User**
-     * [FR1.02: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
-     * [FR1.03: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
-     * [FR1.04: User enters a comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
-     * [FR1.05: The system shall store the data](https://github.com/Scott1272/CS690-FinalProject-/issues/8)
-     * [FR1.06: User Selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/5)
+     * [FR1.01: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
+     * [FR1.02: User Enters Spanish word learned](https://github.com/Scott1272/CS690-FinalProject-/issues/2)
+     * [FR1.03: User enters a comprehension score](https://github.com/Scott1272/CS690-FinalProject-/issues/3)
+     * [FR1.04: The system shall store the data](https://github.com/Scott1272/CS690-FinalProject-/issues/8)
+     * [FR1.05: User Selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/5)
 
 * **UC2.00: Update Comprehension Score**
      * [FR2.01: Select option to update comprehension score of existing words in system](https://github.com/Scott1272/CS690-FinalProject-/issues/10)
