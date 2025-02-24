@@ -33,6 +33,9 @@
 Develop a software application that enables users to effectively track, report, and visualize their Spanish vocabulary learning progress. 
 
 # Use Cases
+
+* **UC0.01: User clocks into application**
+
 * **UC1.00: Collect Words Learned from User**
      * [FR1.01: User will clock in](https://github.com/Scott1272/CS690-FinalProject-/issues/1)
      * [FR1.02: User selects task to complete](https://github.com/Scott1272/CS690-FinalProject-/issues/7)
@@ -54,6 +57,9 @@ Develop a software application that enables users to effectively track, report, 
      * [FR3.04: User selects next action](https://github.com/Scott1272/CS690-FinalProject-/issues/22)
 
 * **UC4: End** 
+
+     * [FR4.01: User is presented with options of next task](https://github.com/Scott1272/CS690-FinalProject-/issues/23)
+     * [4.02: User selects end to clock out](https://github.com/Scott1272/CS690-FinalProject-/issues/24)
 
 # Non-Functional Requirements
   * [NFR1: The user interface shall be simple to use. Providing easy to select options with ability to enter words learned in Spanish and English ](https://github.com/Scott1272/CS690-FinalProject-/issues/6)
